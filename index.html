@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Sayanggg 🤍</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- ========= INTRO ========= -->
+
+<section id="intro">
+
+<div class="intro-content">
+
+<h2>
+Made with Love
+</h2>
+
+<h1>
+Especially For You 🤍
+</h1>
+
+<p>
+
+A little gift prepared with all my heart.
+
+</p>
+
+<button id="introBtn">
+
+Begin ✨
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ========= LOADING ========= -->
+
+<section id="loading">
+
+<div class="loading-box">
+
+<p class="loading-title">
+
+Are You Ready?
+
+</p>
+
+<h1 id="countdown">
+
+3
+
+</h1>
+
+<p class="loading-sub">
+
+Something beautiful is waiting...
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ========= MUSIC ========= -->
+
+<audio id="music" loop>
+
+<source src="jatuhsuka.mp3" type="audio/mpeg">
+
+</audio>
+
+<audio id="paperSound">
+
+<source src="paper.mp3" type="audio/mpeg">
+
+</audio>
+
+<!-- ========= PAGE 1 ========= -->
+
+<section class="page active" id="page1">
+
+<div class="stars"></div>
+
+<div class="container">
+
+<p class="small-text">
+
+To the person who makes my world brighter every day 🤍
+
+</p>
+
+<h1 class="main-title">
+
+Happy Birthday
+
+<span>
+
+Sayanggg 🤍
+
+</span>
+
+</h1>
+
+<p class="date">
+
+07 Agustus 2007
+
+</p>
+
+<div class="envelope" id="envelope">
+
+<div class="envelope-back"></div>
+
+<div class="envelope-front"></div>
+
+<div class="letter">
+
+<h2>
+
+For You 🤍
+
+</h2>
+
+<p>
+
+Open Me
+
+</p>
+
+</div>
+
+</div>
+
+<button id="openGift">
+
+Open Gift 🎁
+
+</button>
+
+</div>
+
+</section>
+<!-- ========= PAGE 2 : LETTER ========= -->
+
+<section class="page" id="page2">
+
+<div class="letter-container">
+
+<div class="paper">
+
+<h1>
+Happy Birthday Sayanggg 🤍
+</h1>
+
+<p id="typingLetter">
+
+Hari ini adalah hari yang sangat spesial.
+
+Aku cuma ingin mengucapkan terima kasih karena kamu sudah hadir di hidupku.
+
+Semoga di umurmu yang baru ini kamu selalu sehat, bahagia, dimudahkan dalam setiap langkah, dan semua impianmu satu per satu bisa terwujud.
+
+Aku berharap senyum yang selalu kamu berikan ke orang lain juga akan selalu kembali kepadamu.
+
+Happy Birthday, Sayang. 🤍
+
+</p>
+
+<button class="nextBtn" onclick="showPage(2)">
+Continue ✨
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ========= PAGE 3 : GALLERY ========= -->
+
+<section class="page" id="page3">
+
+<h1 class="gallery-title">
+
+Our Memories 🤍
+
+</h1>
+
+<p class="gallery-sub">
+
+Every picture tells a beautiful story.
+
+</p>
+
+<div class="gallery">
+
+<div class="photo-card" onclick="showMessage(1)">
+<img src="images/foto1.jpg" alt="">
+<p>Our Beginning 🤍</p>
+</div>
+
+<div class="photo-card" onclick="showMessage(2)">
+<img src="images/foto2.jpg" alt="">
+<p>Your Smile ✨</p>
+</div>
+
+<div class="photo-card" onclick="showMessage(3)">
+<img src="images/foto3.jpg" alt="">
+<p>Favorite Day 🌸</p>
+</div>
+
+<div class="photo-card" onclick="showMessage(4)">
+<img src="images/foto4.jpg" alt="">
+<p>Sweet Memory 🤍</p>
+</div>
+
+<div class="photo-card" onclick="showMessage(5)">
+<img src="images/foto5.jpg" alt="">
+<p>Little Happiness 🤎</p>
+</div>
+
+<div class="photo-card" onclick="showMessage(6)">
+<img src="images/foto6.jpg" alt="">
+<p>Always Together</p>
+</div>
+
+<div class="photo-card" onclick="showMessage(7)">
+<img src="images/foto7.jpg" alt="">
+<p>Best Moment</p>
+</div>
+
+<div class="photo-card" onclick="showMessage(8)">
+<img src="images/foto8.jpg" alt="">
+<p>Forever Us</p>
+</div>
+
+<div class="photo-card" onclick="showMessage(9)">
+<img src="images/foto9.jpg" alt="">
+<p>Thank You 🤍</p>
+</div>
+
+<div class="photo-card birthday-card" onclick="showMessage(10)">
+<img src="images/foto10.jpg" alt="">
+<p>Birthday 2026 🎂</p>
+</div>
+
+</div>
+
+<button class="nextBtn" onclick="showPage(3)">
+Read My Letter 💌
+</button>
+
+</section>
+
+<!-- ========= POPUP ========= -->
+
+<div id="memoryPopup" class="popup">
+
+<div class="popup-content">
+
+<span class="closePopup" onclick="closeMessage()">
+
+×
+
+</span>
+
+<h2 id="popupTitle"></h2>
+
+<p id="popupText"></p>
+
+</div>
+
+</div>
+<!-- ========= PAGE 4 : SPECIAL LETTER ========= -->
+
+<section class="page" id="page4">
+
+<div class="special-letter">
+
+<h1>For My Favorite Person 🤍</h1>
+
+<div class="letter-scroll">
+
+<p>
+
+Happy Birthday Sayanggg 🤍
+
+Di hari spesialmu ini, aku cuma ingin mengucapkan terima kasih karena sudah hadir di hidupku. Memiliki kamu adalah salah satu keberuntungan terbesar yang pernah aku rasakan, dan aku benar-benar bersyukur bisa mengenalmu sampai sejauh ini.
+
+Aku berharap apa pun yang akan kita hadapi ke depannya, kita selalu bisa saling memahami, saling mendukung, dan saling memaafkan. Karena setiap hubungan pasti memiliki cerita dan tantangannya sendiri, tetapi aku percaya semuanya akan terasa lebih ringan jika kita menghadapinya bersama.
+
+Semoga di umurmu yang baru ini kamu selalu sehat, bahagia, dimudahkan dalam setiap langkah, dan semua impianmu bisa tercapai. Tetaplah menjadi pribadi yang baik, rendah hati, dan selalu membawa kebahagiaan untuk orang-orang di sekitarmu.
+
+Happy Birthday, Sayanggg. Terima kasih sudah menjadi bagian terindah dalam hidupku. Semoga kita masih diberi banyak kesempatan untuk menciptakan kenangan indah bersama.
+
+I Love You Forever. 🤍
+
+</p>
+
+</div>
+
+<button class="nextBtn" onclick="showPage(4)">
+
+One More Surprise 🎁
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ========= PAGE 5 : GIFT BOX ========= -->
+
+<section class="page" id="page5">
+
+<div class="gift-section">
+
+<h2>One More Gift 🤍</h2>
+
+<p>Klik kotak hadiahnya ya ✨</p>
+
+<div id="giftBox" class="gift-box" onclick="openGiftBox()">
+
+🎁
+
+</div>
+
+<div id="giftContent" class="gift-content">
+
+<img src="images/foto11.jpg" alt="Birthday">
+
+<h2>Happy Birthday Sayanggg 🤍</h2>
+
+<p>
+
+Thank you for being my favorite person.
+
+Happy Birthday,
+
+I Love You Forever 🤍
+
+</p>
+
+<button class="nextBtn" onclick="showPage(5)">
+
+Final Surprise 🌙
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ========= PAGE 6 : NIGHT SKY ========= -->
+
+<section class="page" id="page6">
+
+<div class="night-sky">
+
+<div class="moon"></div>
+
+<div class="stars-bg"></div>
+
+<div class="ending-card">
+
+<h1>Happy Birthday 🤍</h1>
+
+<h2>07 Agustus 2007</h2>
+
+<p>
+
+Thank you for being my favorite person.
+
+Happy Birthday,
+
+I Love You Forever 🤍
+
+</p>
+
+<button onclick="restartJourney()" class="mainButton">
+
+Replay Journey 🤍
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ========= FLOWERS ========= -->
+
+<div id="flowers"></div>
+
+<!-- ========= HEARTS ========= -->
+
+<div id="hearts"></div>
+
+<!-- ========= CONFETTI ========= -->
+
+<div id="confetti"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
